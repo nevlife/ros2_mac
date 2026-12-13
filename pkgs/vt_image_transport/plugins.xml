@@ -1,0 +1,8 @@
+<library path="vt_image_transport">
+  <class name="image_transport/vtcompressed_sub" type="vt_image_transport::VtSubscriber"
+         base_class_type="image_transport::SubscriberPlugin">
+    <description>
+      Subscribes to the compressed topic and decodes JPEG with the VideoToolbox hardware decoder.
+    </description>
+  </class>
+</library>

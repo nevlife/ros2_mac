@@ -1,0 +1,84 @@
+# ros2_plus overlay for macOS: the ros2_plus repositories from the nevlife forks,
+# pinned to the commits last built and tested on macOS. Patches in patches/<repo>/ are
+# applied after import (setup.sh).
+repositories:
+  ros2/common_interfaces:
+    type: git
+    url: https://github.com/ros2/common_interfaces.git
+    version: a941f14bb318d8d904505ed935ccbb97f24a70a4
+  ros2/geometry2:
+    type: git
+    url: https://github.com/nevlife/geometry2.git
+    version: 1910713d604377cb8a9cfd635a4064459bd2fae8
+  ros2/launch:
+    type: git
+    url: https://github.com/nevlife/launch.git
+    version: ec289ae9a31b633572b43f84809f87040afacdfa
+  ros2/launch_ros:
+    type: git
+    url: https://github.com/nevlife/launch_ros.git
+    version: 17faa01c148537bfa4ad03c4b855437f2dc5e32f
+  ros2/message_filters:
+    type: git
+    url: https://github.com/ros2/message_filters.git
+    version: 05a6b5fee7beaf5c3c0334ee371eacdcd2e43a9d
+  ros2/rcl:
+    type: git
+    url: https://github.com/nevlife/rcl.git
+    version: 6793a024337a1600b06ad5abe3788ee1142d3fbc
+  ros2/rclcpp:
+    type: git
+    url: https://github.com/nevlife/rclcpp.git
+    version: 9886d2263d16cf5cd34a466a04665e9081e056f3
+  ros2/rclpy:
+    type: git
+    url: https://github.com/nevlife/rclpy.git
+    version: aa1c991fe333e19cd5f28b600452eb21d36eeb79
+  ros2/rmw_cyclonedds:
+    type: git
+    url: https://github.com/nevlife/rmw_cyclonedds.git
+    version: d001626498440ad6c05fbeec3b30f6ce15fb8b6f
+  ros2/rmw_implementation:
+    type: git
+    url: https://github.com/ros2/rmw_implementation.git
+    version: 835ff87c676cd65634edd3ad7ba88c8d8a0452e7
+  ros2/rmw_zenoh:
+    type: git
+    url: https://github.com/nevlife/rmw_zenoh.git
+    version: 080a95a1827d46ec827a1ebfba9f15fe20ce29f6
+  ros2/ros2cli:
+    type: git
+    url: https://github.com/nevlife/ros2cli.git
+    version: 5a9f2dcc4671bea029b782b2fd5588e797ea0ec5
+  ros2/rosbag2:
+    type: git
+    url: https://github.com/nevlife/rosbag2.git
+    version: 18a54b06fe18309cd48c007a71e35064f8266e88
+  ros2/rosidl:
+    type: git
+    url: https://github.com/ros2/rosidl.git
+    version: 35cc273b3eefda68c1f58b581729b4550feac1ee
+  ros2/rosidl_typesupport:
+    type: git
+    url: https://github.com/ros2/rosidl_typesupport.git
+    version: 9fcbb58b797b35a69dcc8ba111049a08eaa4aba1
+  ros2/rviz:
+    type: git
+    url: https://github.com/nevlife/rviz.git
+    version: 40b3f856ddbb52dc98e23cbb24c1479a3256a78c
+  ros2/vision_opencv:
+    type: git
+    url: https://github.com/nevlife/vision_opencv.git
+    version: 0d5d039f09f48cfacbb5f05b50280cf4e8a350d0
+  ros2/image_common:
+    type: git
+    url: https://github.com/nevlife/image_common.git
+    version: d0c103916317ec8ba614bfbd4be81a52374653c9
+  ros2/image_transport_plugins:
+    type: git
+    url: https://github.com/nevlife/image_transport_plugins.git
+    version: 014167ea691ba34dcd0cde14ff24bae638c85d76
+  ros2/system_tests:
+    type: git
+    url: https://github.com/nevlife/system_tests.git
+    version: 338621ace25e6a0da69ac71674df879fafa9e880

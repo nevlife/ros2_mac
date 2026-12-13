@@ -1,0 +1,6 @@
+# macOS layer: rviz with the GL3Plus and Metal render systems (branch macos of the rviz fork).
+repositories:
+  ros2/rviz:
+    type: git
+    url: https://github.com/nevlife/rviz.git
+    version: 92851a626994e47363f92abe56ade20059c33e83

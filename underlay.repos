@@ -1,0 +1,325 @@
+# Stock Jazzy for macOS: ros2/ros2 jazzy (cf1dbea) minus the repositories listed in README.md,
+# plus rmw_zenoh 0.2.13.
+# vision_opencv and image_transport_plugins (upstream jazzy) give stock rviz the
+# compressed transport, as the ros2_plus overlay has.
+repositories:
+  ament/ament_cmake:
+    type: git
+    url: https://github.com/ament/ament_cmake.git
+    version: 246e4164ed9caf1596a706cc405820aacc81dc89
+  ament/ament_index:
+    type: git
+    url: https://github.com/ament/ament_index.git
+    version: 2ccdcb8fd19a364fc793273b5793459207a440b9
+  ament/ament_lint:
+    type: git
+    url: https://github.com/ament/ament_lint.git
+    version: 9121ac787058642730206a52daba614f9c86b0fb
+  ament/ament_package:
+    type: git
+    url: https://github.com/ament/ament_package.git
+    version: ee3c5eda4fbc4df2c7a135d0ac1385e4a53fa0ee
+  ament/google_benchmark_vendor:
+    type: git
+    url: https://github.com/ament/google_benchmark_vendor.git
+    version: 8d70898e23f1e8ddf32de7aa39909359c5d2d701
+  ament/googletest:
+    type: git
+    url: https://github.com/ament/googletest.git
+    version: 449327bfc17e58db5ce53955b8e250427909a1c8
+  eProsima/Fast-CDR:
+    type: git
+    url: https://github.com/eProsima/Fast-CDR.git
+    version: 757d5e422253568c487ad97c22e44680fc1ddbaf
+  eclipse-cyclonedds/cyclonedds:
+    type: git
+    url: https://github.com/eclipse-cyclonedds/cyclonedds.git
+    version: 5041f3560c088c99e5088b2b8520b69169621196
+  gazebo-release/gz_cmake_vendor:
+    type: git
+    url: https://github.com/gazebo-release/gz_cmake_vendor.git
+    version: a150651a336feb4ca5b19246ff5ce849905ef981
+  gazebo-release/gz_math_vendor:
+    type: git
+    url: https://github.com/gazebo-release/gz_math_vendor.git
+    version: 887b1c499e668072707c40ba04662740e702c371
+  gazebo-release/gz_utils_vendor:
+    type: git
+    url: https://github.com/gazebo-release/gz_utils_vendor.git
+    version: 460f6497503f4deea3e656e2f9ba4c6fe6b37277
+  osrf/osrf_pycommon:
+    type: git
+    url: https://github.com/osrf/osrf_pycommon.git
+    version: 7dc6da97b4765af5db43fa475ddee2c3e5999fbd
+  osrf/osrf_testing_tools_cpp:
+    type: git
+    url: https://github.com/osrf/osrf_testing_tools_cpp.git
+    version: ab362a640ef30ca207c04d2c033392bbc6fcdf31
+  ros-perception/image_common:
+    type: git
+    url: https://github.com/ros-perception/image_common.git
+    version: f1444cf32ce82672c2b75e1c964a72c4b0245996
+  ros-perception/image_transport_plugins:
+    type: git
+    url: https://github.com/ros-perception/image_transport_plugins.git
+    version: 4ea32edbf7b9c70a655be5e2f41cc5d7bae5ef5a
+  ros-perception/laser_geometry:
+    type: git
+    url: https://github.com/ros-perception/laser_geometry.git
+    version: a6f54a8436cc235160299daf99229d8b1588645e
+  ros-perception/point_cloud_transport:
+    type: git
+    url: https://github.com/ros-perception/point_cloud_transport.git
+    version: 36ad1f1dc0b1e1aabb43b3194acba0492622e25a
+  ros-perception/vision_opencv:
+    type: git
+    url: https://github.com/ros-perception/vision_opencv.git
+    version: bbf1e1b7f1447ee620e253a05a35d032f9a780bf
+  ros-planning/navigation_msgs:
+    type: git
+    url: https://github.com/ros-planning/navigation_msgs.git
+    version: 111e0b84c0fb675229fbaec8e7b794f42af145ae
+  ros-tooling/keyboard_handler:
+    type: git
+    url: https://github.com/ros-tooling/keyboard_handler.git
+    version: b007b08de43ecb9fe12bf72c406b4345de8d42b4
+  ros-tooling/libstatistics_collector:
+    type: git
+    url: https://github.com/ros-tooling/libstatistics_collector.git
+    version: 150e1b0e1fbf920a97e4319f98eaf02be27fa892
+  ros-visualization/interactive_markers:
+    type: git
+    url: https://github.com/ros-visualization/interactive_markers.git
+    version: 4a525577788b2daedcfdafa5fd94b844c73d4a31
+  ros/class_loader:
+    type: git
+    url: https://github.com/ros/class_loader.git
+    version: c404b82f04e6b0cce5c6205626b2d35fdf4dc882
+  ros/kdl_parser:
+    type: git
+    url: https://github.com/ros/kdl_parser.git
+    version: c6f0299344afd1afbeb442fe37e073be69dd5e47
+  ros/pluginlib:
+    type: git
+    url: https://github.com/ros/pluginlib.git
+    version: d09dc3eb672b6b4ea3a7c8f2c1189e08bbbfa1e1
+  ros/resource_retriever:
+    type: git
+    url: https://github.com/ros/resource_retriever.git
+    version: 549b0c712f18c33699b4ce43ddc294a9ab7d2188
+  ros/robot_state_publisher:
+    type: git
+    url: https://github.com/ros/robot_state_publisher.git
+    version: d1b994d2d2eb19e4d2886be57211114134f25b50
+  ros/ros_environment:
+    type: git
+    url: https://github.com/ros/ros_environment.git
+    version: 700bc3fe477cbe64cf50863968a4fbee2833ecff
+  ros/urdfdom:
+    type: git
+    url: https://github.com/ros/urdfdom.git
+    version: 79f079d1fd403f8102a4053b818719b966b5f49d
+  ros/urdfdom_headers:
+    type: git
+    url: https://github.com/ros/urdfdom_headers.git
+    version: af0f9306bcb6b88dcc79d75f28f6c5257c883bfd
+  ros2/ament_cmake_ros:
+    type: git
+    url: https://github.com/ros2/ament_cmake_ros.git
+    version: 5b77a227b940a25be5224d78d37591c8baccd756
+  ros2/common_interfaces:
+    type: git
+    url: https://github.com/ros2/common_interfaces.git
+    version: a941f14bb318d8d904505ed935ccbb97f24a70a4
+  ros2/console_bridge_vendor:
+    type: git
+    url: https://github.com/ros2/console_bridge_vendor.git
+    version: f25fd1103fcd839e796822892e267559f5e336a7
+  ros2/demos:
+    type: git
+    url: https://github.com/ros2/demos.git
+    version: 37e25e0dece32f972b3cc8677b6aab3e891a9365
+  ros2/eigen3_cmake_module:
+    type: git
+    url: https://github.com/ros2/eigen3_cmake_module.git
+    version: 0c41e7d02cf61e066e9cb886e19652ab39a94042
+  ros2/example_interfaces:
+    type: git
+    url: https://github.com/ros2/example_interfaces.git
+    version: 4ed406d1277df78be01a31005306d69e7592a993
+  ros2/geometry2:
+    type: git
+    url: https://github.com/ros2/geometry2.git
+    version: f702874b1c8535d6a038230ab2cda0ba5d521ebd
+  ros2/launch:
+    type: git
+    url: https://github.com/ros2/launch.git
+    version: 41d58e36823026aa81955133c3b27d8baa596899
+  ros2/launch_ros:
+    type: git
+    url: https://github.com/ros2/launch_ros.git
+    version: 97b758478d8bf343a1e83ab419210d790da53d80
+  ros2/libyaml_vendor:
+    type: git
+    url: https://github.com/ros2/libyaml_vendor.git
+    version: 57b7deca1fa34ea95a6456c0cc08070c4ab389c2
+  ros2/message_filters:
+    type: git
+    url: https://github.com/ros2/message_filters.git
+    version: d655e78c6b86e43301a082df384c941bdd9dc19f
+  ros2/mimick_vendor:
+    type: git
+    url: https://github.com/ros2/mimick_vendor.git
+    version: 66370f6f64928bedb31884661399eb27d496b31b
+  ros2/orocos_kdl_vendor:
+    type: git
+    url: https://github.com/ros2/orocos_kdl_vendor.git
+    version: 54d67325699a06bf9d2e7ba66161526f09138d63
+  ros2/performance_test_fixture:
+    type: git
+    url: https://github.com/ros2/performance_test_fixture.git
+    version: bc4d5b6b30fa75b6b0d37fc66612d6be9af6815d
+  ros2/pybind11_vendor:
+    type: git
+    url: https://github.com/ros2/pybind11_vendor.git
+    version: f67c58969e6033c737f1bbd0edd1fe018fd1d9ad
+  ros2/python_cmake_module:
+    type: git
+    url: https://github.com/ros2/python_cmake_module.git
+    version: 25a28a647061476c78dd6d46eeac87a9bc5db888
+  ros2/rcl:
+    type: git
+    url: https://github.com/ros2/rcl.git
+    version: 18d96c9c2b98e616324ae9a2c7701dd0b0886ff0
+  ros2/rcl_interfaces:
+    type: git
+    url: https://github.com/ros2/rcl_interfaces.git
+    version: 7aa3caf43377ea6ad615bc1040832e2c7566bfbe
+  ros2/rcl_logging:
+    type: git
+    url: https://github.com/ros2/rcl_logging.git
+    version: 727920c2592be6deb6983f0fe1b57cbc929cbb70
+  ros2/rclcpp:
+    type: git
+    url: https://github.com/ros2/rclcpp.git
+    version: 777ebc74624f6765810fc8ad165759d86c7f00dd
+  ros2/rclpy:
+    type: git
+    url: https://github.com/ros2/rclpy.git
+    version: 4e607c09d624debc39a4ae5405680c06d87fac35
+  ros2/rcpputils:
+    type: git
+    url: https://github.com/ros2/rcpputils.git
+    version: 67590324311ce4c60fef774205d55c93fe3cf1b6
+  ros2/rcutils:
+    type: git
+    url: https://github.com/ros2/rcutils.git
+    version: 26413034bab69688475f230ea7723e534ec3f8cd
+  ros2/rmw:
+    type: git
+    url: https://github.com/ros2/rmw.git
+    version: 8cb94a87cf3f4049abe2d563af893517bf336930
+  ros2/rmw_cyclonedds:
+    type: git
+    url: https://github.com/ros2/rmw_cyclonedds.git
+    version: 20b192ae744f2fe56767e68081a46ad0d7f7a0ec
+  ros2/rmw_dds_common:
+    type: git
+    url: https://github.com/ros2/rmw_dds_common.git
+    version: 2e3ebf31850a8b05430fb44230ead2d566b8ff1d
+  ros2/rmw_implementation:
+    type: git
+    url: https://github.com/ros2/rmw_implementation.git
+    version: 835ff87c676cd65634edd3ad7ba88c8d8a0452e7
+  ros2/rmw_zenoh:
+    type: git
+    url: https://github.com/ros2/rmw_zenoh.git
+    version: d328f2644fdad56a9bee539488f01c11aa6e7cc4
+  ros2/ros2_tracing:
+    type: git
+    url: https://github.com/ros2/ros2_tracing.git
+    version: 615d3dc1ea9ce39784f36ab8bce3b362cd530a07
+  ros2/ros2cli:
+    type: git
+    url: https://github.com/ros2/ros2cli.git
+    version: a71e5b3c982384aa8081202f8b21a189f0eb7ce7
+  ros2/ros2cli_common_extensions:
+    type: git
+    url: https://github.com/ros2/ros2cli_common_extensions.git
+    version: 59894d41db404360847e09eddfe09bfa3816898c
+  ros2/ros_testing:
+    type: git
+    url: https://github.com/ros2/ros_testing.git
+    version: 8e69ee4cb14357ce72d99ac146b1dbd1867593f1
+  ros2/rosbag2:
+    type: git
+    url: https://github.com/ros2/rosbag2.git
+    version: 12b5e8ba4eb5665501a16f0d9e050552a1149f56
+  ros2/rosidl:
+    type: git
+    url: https://github.com/ros2/rosidl.git
+    version: 85fa592b698b0f665e3120f48fac0d35e2f7d8a4
+  ros2/rosidl_core:
+    type: git
+    url: https://github.com/ros2/rosidl_core.git
+    version: c6eb22b0e77cf57b19e9c6ffd114a00749404215
+  ros2/rosidl_dds:
+    type: git
+    url: https://github.com/ros2/rosidl_dds.git
+    version: 8d6fdb365792c81861cf1d49da2d265e91dca86d
+  ros2/rosidl_defaults:
+    type: git
+    url: https://github.com/ros2/rosidl_defaults.git
+    version: 9749b5919add7e5960cd931ec547d45f06bd0025
+  ros2/rosidl_dynamic_typesupport:
+    type: git
+    url: https://github.com/ros2/rosidl_dynamic_typesupport.git
+    version: cb8c54d12c678daa70410bb0626ed8626f561e45
+  ros2/rosidl_python:
+    type: git
+    url: https://github.com/ros2/rosidl_python.git
+    version: fe4e01f2007d3451bf73c0cb334b96a7de759ef2
+  ros2/rosidl_runtime_py:
+    type: git
+    url: https://github.com/ros2/rosidl_runtime_py.git
+    version: d4ecf989475394104f00e01868320381f4e3ccc6
+  ros2/rosidl_typesupport:
+    type: git
+    url: https://github.com/ros2/rosidl_typesupport.git
+    version: 9fcbb58b797b35a69dcc8ba111049a08eaa4aba1
+  ros2/rosidl_typesupport_fastrtps:
+    type: git
+    url: https://github.com/ros2/rosidl_typesupport_fastrtps.git
+    version: b883555055cce17982a22172a42ef557ef40bac5
+  ros2/rpyutils:
+    type: git
+    url: https://github.com/ros2/rpyutils.git
+    version: 973dbcc0a0a18299d840d089e47372d569264c31
+  ros2/rviz:
+    type: git
+    url: https://github.com/ros2/rviz.git
+    version: e2e1a1562ae5a99975ec4052856064becec9da0c
+  ros2/spdlog_vendor:
+    type: git
+    url: https://github.com/ros2/spdlog_vendor.git
+    version: cd399009a655b88a16b2a2c3a9cd0c9f64140d38
+  ros2/test_interface_files:
+    type: git
+    url: https://github.com/ros2/test_interface_files.git
+    version: 1c92e082fe14f90b772d308d113e510ad2c79fb9
+  ros2/tinyxml2_vendor:
+    type: git
+    url: https://github.com/ros2/tinyxml2_vendor.git
+    version: 576ca46707b6e183911daac625910ee6d6be2f45
+  ros2/unique_identifier_msgs:
+    type: git
+    url: https://github.com/ros2/unique_identifier_msgs.git
+    version: 901599ee92c2ee949f42a5c5d821c92b3e515d69
+  ros2/urdf:
+    type: git
+    url: https://github.com/ros2/urdf.git
+    version: 2c6f1d0ed42890a0e30ef182c9055972cb8b883c
+  ros2/yaml_cpp_vendor:
+    type: git
+    url: https://github.com/ros2/yaml_cpp_vendor.git
+    version: 867dd6b7305e2e812a24249c03fba2af62a32c5b

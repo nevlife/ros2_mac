@@ -1,0 +1,29 @@
+From 75745e0b9b8fec5086fc6f909420f8b2607af5c4 Mon Sep 17 00:00:00 2001
+From: nevlife <>
+Date: Fri, 11 Dec 2026 01:15:53 +0900
+Subject: [PATCH] fix(rviz_common): name the ROS thread with the macOS
+ pthread_setname_np
+
+---
+ .../src/rviz_common/ros_integration/gui_dispatch_executor.cpp | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/rviz_common/src/rviz_common/ros_integration/gui_dispatch_executor.cpp b/rviz_common/src/rviz_common/ros_integration/gui_dispatch_executor.cpp
+index 45d4b39d..58a060d5 100644
+--- a/rviz_common/src/rviz_common/ros_integration/gui_dispatch_executor.cpp
++++ b/rviz_common/src/rviz_common/ros_integration/gui_dispatch_executor.cpp
+@@ -81,7 +81,11 @@ void GuiDispatchExecutor::start()
+ {
+   thread_ = std::thread(
+     [this]() {
++#ifdef __APPLE__
++      pthread_setname_np("rviz_ros");  // macOS names only the calling thread
++#else
+       pthread_setname_np(pthread_self(), "rviz_ros");
++#endif
+       spin();
+     });
+ }
+-- 
+2.50.1 (Apple Git-155)
+
